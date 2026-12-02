@@ -46,7 +46,7 @@
   &:where([data-contrast]) {
     /* this variable is available behind a feature flag in gh/gh */
     /* stylelint-disable-next-line primer/colors */
-    background-color: var(--control-bgColor-contrast, var(--bgColor-inset));
+    background-color: var(--control-bgColor-contrast, var(--bgColor-sunken));
   }
 
   &:where([data-disabled]) {
