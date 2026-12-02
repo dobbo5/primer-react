@@ -433,7 +433,7 @@ const colors = {
       canvas: {
         default: 'var(--bgColor-default, var(--color-canvas-default, #ffffff))',
         overlay: 'var(--overlay-bgColor, var(--color-canvas-overlay, #ffffff))',
-        inset: 'var(--bgColor-inset, var(--color-canvas-inset, #f6f8fa))',
+        inset: 'var(--bgColor-sunken, var(--color-canvas-inset, #f6f8fa))',
         subtle: 'var(--bgColor-muted, var(--color-canvas-subtle, #f6f8fa))',
       },
       border: {
@@ -992,7 +992,7 @@ const colors = {
       canvas: {
         default: 'var(--bgColor-default, var(--color-canvas-default, #ffffff))',
         overlay: 'var(--overlay-bgColor, var(--color-canvas-overlay, #ffffff))',
-        inset: 'var(--bgColor-inset, var(--color-canvas-inset, #ffffff))',
+        inset: 'var(--bgColor-sunken, var(--color-canvas-inset, #ffffff))',
         subtle: 'var(--bgColor-muted, var(--color-canvas-subtle, #e7ecf0))',
       },
       border: {
@@ -1565,7 +1565,7 @@ const colors = {
       canvas: {
         default: 'var(--bgColor-default, var(--color-canvas-default, #ffffff))',
         overlay: 'var(--overlay-bgColor, var(--color-canvas-overlay, #ffffff))',
-        inset: 'var(--bgColor-inset, var(--color-canvas-inset, #f6f8fa))',
+        inset: 'var(--bgColor-sunken, var(--color-canvas-inset, #f6f8fa))',
         subtle: 'var(--bgColor-muted, var(--color-canvas-subtle, #f6f8fa))',
       },
       border: {
@@ -2139,7 +2139,7 @@ const colors = {
       canvas: {
         default: 'var(--bgColor-default, var(--color-canvas-default, #ffffff))',
         overlay: 'var(--overlay-bgColor, var(--color-canvas-overlay, #ffffff))',
-        inset: 'var(--bgColor-inset, var(--color-canvas-inset, #f6f8fa))',
+        inset: 'var(--bgColor-sunken, var(--color-canvas-inset, #f6f8fa))',
         subtle: 'var(--bgColor-muted, var(--color-canvas-subtle, #f6f8fa))',
       },
       border: {
@@ -2708,7 +2708,7 @@ const colors = {
       canvas: {
         default: 'var(--bgColor-default, var(--color-canvas-default, #0d1117))',
         overlay: 'var(--overlay-bgColor, var(--color-canvas-overlay, #161b22))',
-        inset: 'var(--bgColor-inset, var(--color-canvas-inset, #010409))',
+        inset: 'var(--bgColor-sunken, var(--color-canvas-inset, #010409))',
         subtle: 'var(--bgColor-muted, var(--color-canvas-subtle, #161b22))',
       },
       border: {
@@ -3276,7 +3276,7 @@ const colors = {
       canvas: {
         default: 'var(--bgColor-default, var(--color-canvas-default, #22272e))',
         overlay: 'var(--overlay-bgColor, var(--color-canvas-overlay, #2d333b))',
-        inset: 'var(--bgColor-inset, var(--color-canvas-inset, #1c2128))',
+        inset: 'var(--bgColor-sunken, var(--color-canvas-inset, #1c2128))',
         subtle: 'var(--bgColor-muted, var(--color-canvas-subtle, #2d333b))',
       },
       border: {
@@ -3836,7 +3836,7 @@ const colors = {
       canvas: {
         default: 'var(--bgColor-default, var(--color-canvas-default, #0a0c10))',
         overlay: 'var(--overlay-bgColor, var(--color-canvas-overlay, #272b33))',
-        inset: 'var(--bgColor-inset, var(--color-canvas-inset, #010409))',
+        inset: 'var(--bgColor-sunken, var(--color-canvas-inset, #010409))',
         subtle: 'var(--bgColor-muted, var(--color-canvas-subtle, #272b33))',
       },
       border: {
@@ -4409,7 +4409,7 @@ const colors = {
       canvas: {
         default: 'var(--bgColor-default, var(--color-canvas-default, #0d1117))',
         overlay: 'var(--overlay-bgColor, var(--color-canvas-overlay, #161b22))',
-        inset: 'var(--bgColor-inset, var(--color-canvas-inset, #010409))',
+        inset: 'var(--bgColor-sunken, var(--color-canvas-inset, #010409))',
         subtle: 'var(--bgColor-muted, var(--color-canvas-subtle, #161b22))',
       },
       border: {
@@ -4980,7 +4980,7 @@ const colors = {
       canvas: {
         default: 'var(--bgColor-default, var(--color-canvas-default, #0d1117))',
         overlay: 'var(--overlay-bgColor, var(--color-canvas-overlay, #161b22))',
-        inset: 'var(--bgColor-inset, var(--color-canvas-inset, #010409))',
+        inset: 'var(--bgColor-sunken, var(--color-canvas-inset, #010409))',
         subtle: 'var(--bgColor-muted, var(--color-canvas-subtle, #161b22))',
       },
       border: {

@@ -61,7 +61,7 @@
     background-color: var(--fgColor-accent);
     border-radius: var(--borderRadius-full);
     /* stylelint-disable-next-line primer/box-shadow */
-    box-shadow: 0 0 0 calc(var(--base-size-4) / 2) var(--bgColor-inset);
+    box-shadow: 0 0 0 calc(var(--base-size-4) / 2) var(--bgColor-sunken);
   }
 
   &:where([data-notification-indicator='button'])::before {
